@@ -1,0 +1,1 @@
+Argentina's Delight Minecraft mod made and uploaded on CurseForge by guillefreak. This wiki is fan-made.
